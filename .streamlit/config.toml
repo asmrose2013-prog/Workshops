@@ -1,0 +1,53 @@
+[server]
+enableStaticServing = true
+
+[client]
+showSidebarNavigation = false
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#14584A"
+backgroundColor = "#F6F8F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17302A"
+borderColor = "#D5DED8"
+showWidgetBorder = true
+baseRadius = "10px"
+font = "Plex Arabic, sans-serif"
+
+[[theme.fontFaces]]
+family = "Plex Arabic"
+url = "app/static/plex-arabic-400.woff2"
+weight = 400
+unicodeRange = "U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC, U+200C-200E"
+
+[[theme.fontFaces]]
+family = "Plex Arabic"
+url = "app/static/plex-latin-400.woff2"
+weight = 400
+unicodeRange = "U+0000-00FF, U+2010-2027, U+2190-2193"
+
+[[theme.fontFaces]]
+family = "Plex Arabic"
+url = "app/static/plex-arabic-600.woff2"
+weight = 600
+unicodeRange = "U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC, U+200C-200E"
+
+[[theme.fontFaces]]
+family = "Plex Arabic"
+url = "app/static/plex-latin-600.woff2"
+weight = 600
+unicodeRange = "U+0000-00FF, U+2010-2027, U+2190-2193"
+
+[[theme.fontFaces]]
+family = "Plex Arabic"
+url = "app/static/plex-arabic-700.woff2"
+weight = 700
+unicodeRange = "U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFC, U+200C-200E"
+
+[[theme.fontFaces]]
+family = "Plex Arabic"
+url = "app/static/plex-latin-700.woff2"
+weight = 700
+unicodeRange = "U+0000-00FF, U+2010-2027, U+2190-2193"
