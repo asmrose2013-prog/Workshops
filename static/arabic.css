@@ -1,0 +1,14 @@
+
+/* Only loaded in Arabic: the page runs from right to left. */
+[data-testid="stMainBlockContainer"] { direction: rtl; text-align: right; }
+[data-testid="stVegaLiteChart"] { direction: ltr; }
+[data-testid="stMain"] :is(input, h1, h2, h3, p) { text-align: right; }
+[data-testid="stMain"] button p { text-align: center; }
+[data-testid="stElementContainer"]:has(> [data-testid="stHeading"], > [data-testid="stMarkdown"]),
+[data-testid="stHeading"], [data-testid="stMarkdown"] { width: 100% !important; }
+.banner::after {
+  -webkit-mask-image: linear-gradient(to left, transparent, #000);
+  mask-image: linear-gradient(to left, transparent, #000);
+}
+/* Emails, times and English names keep their own left-to-right order. */
+.desk-table td { unicode-bidi: plaintext; text-align: right; }
