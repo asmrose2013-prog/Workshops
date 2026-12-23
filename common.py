@@ -49,7 +49,7 @@ def start_page(title, subtitle):
             st.session_state["language"] = other_language
             st.rerun()
 
-    banner(words[title], words[subtitle], words["credit"])
+    banner(words[title], words[subtitle])
     return words, is_arabic
 
 

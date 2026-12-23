@@ -21,11 +21,11 @@ def load_look(is_arabic):
 # text, and can never be run by the browser as code.
 
 
-def banner(title, subtitle, credit):
+def banner(title, subtitle):
     """The green block at the top of every page."""
     st.html(
         f"""<div class="banner"><h1>{escape(title)}</h1>
-        <p>{escape(subtitle)}</p><small>{escape(credit)}</small></div>"""
+        <p>{escape(subtitle)}</p></div>"""
     )
 
 
